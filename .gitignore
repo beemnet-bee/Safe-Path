@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment — never commit credentials
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+.vercel/
+
+# Local development data (embedded postgres, local uploads)
+data/
+
+# Capacitor native build output (regenerated with npx cap add android)
+android/
+ios/
+
+# Drizzle kit internals
+drizzle/meta/.drizzle-kit-lock.json
+
+# OS / editor
+.DS_Store
+*.log
+/tmp/
+
+# Sandbox-local artifacts
+upload/
+download/
+skills/

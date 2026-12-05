@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- SafePath Ethiopia splash screen master -->
+  <rect width="512" height="512" fill="#F8F9F5"/>
+  <path d="M256 120 L376 168 V276 C376 354 322 418 256 444 C190 418 136 354 136 276 V168 Z" fill="#A8D65E"/>
+  <path d="M256 144 L352 182 V276 C352 336 314 386 256 410 C198 386 160 336 160 276 V182 Z" fill="#171A15" fill-opacity="0.94"/>
+  <path d="M188 292 C220 292 214 240 248 226 C282 212 272 256 324 240" stroke="#A8D65E" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="188" cy="292" r="16" fill="#F8F9F5"/>
+  <circle cx="324" cy="240" r="16" fill="#F8F9F5"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- SafePath mark: a shield with a guiding path -->
+  <path d="M32 4 L54 13 V30 C54 45 44.5 55.5 32 60 C19.5 55.5 10 45 10 30 V13 Z" fill="#A8D65E"/>
+  <path d="M32 9 L49 16 V30 C49 42 41.5 50.5 32 54.6 C22.5 50.5 15 42 15 30 V16 Z" fill="#171A15" fill-opacity="0.92"/>
+  <path d="M20 34 C26 34 25 26 31 24 C37 22 36 28 44 26" stroke="#A8D65E" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+  <circle cx="20" cy="34" r="3.6" fill="#F8F9F5"/>
+  <circle cx="44" cy="26" r="3.6" fill="#F8F9F5"/>
+</svg>

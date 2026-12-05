@@ -1,0 +1,62 @@
+/* ─────────────────────────────────────────────────────────────────────────
+   SafePath Ethiopia — design tokens
+   Light mode is the default; dark theme via [data-theme="dark"] on <html>.
+   ───────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Light theme (default) */
+  --bg: #f8f9f5;
+  --surface: #ffffff;
+  --text: #171a15;
+  --text-2: #73786f;
+  --accent: #a8d65e;
+  --accent-hover: #8ebd46;
+  --accent-ink: #2e3d13;
+  --border: #e7eae2;
+  --soft-green: #eff6e5;
+  --danger: #c4453c;
+  --danger-soft: #fbeceb;
+  --warn: #b8860b;
+  --warn-soft: #fbf3df;
+  --info: #3c6fc4;
+  --info-soft: #eaf1fb;
+  --shadow-sm: 0 1px 2px rgba(23, 26, 21, 0.05);
+  --shadow-md: 0 8px 24px -12px rgba(23, 26, 21, 0.16);
+  --shadow-lg: 0 24px 48px -16px rgba(23, 26, 21, 0.22);
+  --shadow-float: 0 16px 40px -12px rgba(23, 26, 21, 0.18);
+
+  --font-heading: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --container: 1180px;
+  --nav-h: 68px;
+  --theme-transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+[data-theme="dark"] {
+  --bg: #11140f;
+  --surface: #191d17;
+  --text: #f4f5ef;
+  --text-2: #a0a69a;
+  --accent: #b7e47b;
+  --accent-hover: #c8eda0;
+  --accent-ink: #17250a;
+  --border: #2b3127;
+  --soft-green: #1d2417;
+  --danger: #e2726a;
+  --danger-soft: #2b1c1a;
+  --warn: #d4a534;
+  --warn-soft: #2b2617;
+  --info: #7ba7e8;
+  --info-soft: #1a2230;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px -12px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 24px 48px -16px rgba(0, 0, 0, 0.6);
+  --shadow-float: 0 16px 40px -12px rgba(0, 0, 0, 0.5);
+}
